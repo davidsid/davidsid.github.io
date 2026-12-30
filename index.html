@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>David Sid, administrateur de lieux culturels et d’associations</title>
+<meta name="description" content="Budget, subventions, contrats, équipe : je m’occupe de tout ce que le public ne voit pas.">
+<meta property="og:title" content="David Sid, administrateur de lieux culturels et d’associations">
+<meta property="og:description" content="Budget, subventions, contrats, équipe : je m’occupe de tout ce que le public ne voit pas.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --papier: #f9dcd8;
+    --encre: #10382d;
+    --rouge: #ab1f1a;
+    --filet: rgba(16, 56, 45, .35);
+    --marge: clamp(1.25rem, 5vw, 5rem);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--papier);
+    color: var(--encre);
+    font-family: "Avenir Next", "Bricolage Grotesque", "Segoe UI", sans-serif;
+    font-size: clamp(1.06rem, .98rem + .35vw, 1.25rem);
+    line-height: 1.45;
+  }
+  main, .pied > div { max-width: 78rem; margin: 0 auto; padding-inline: var(--marge); }
+
+  .tete {
+    display: grid;
+    grid-template-columns: 1fr clamp(9rem, 20vw, 15rem);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: end;
+    padding-block: clamp(2rem, 6vw, 5rem) clamp(2.5rem, 6vw, 4.5rem);
+  }
+  h1 {
+    font-size: clamp(3.6rem, 13vw, 10rem);
+    font-weight: 800;
+    line-height: .84;
+    letter-spacing: -.035em;
+    margin-left: -.04em;
+  }
+  .metier { font-size: clamp(1.3rem, 2.6vw, 2rem); font-weight: 600; line-height: 1.2; margin-top: 1.4rem; max-width: 24ch; }
+  .intro { margin-top: 1rem; max-width: 46ch; }
+
+  .photo { display: block; width: 100%; height: auto; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; width: 50%; }
+  thead th { font-size: clamp(1.5rem, 3.4vw, 2.6rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; padding-bottom: 1rem; }
+  tbody th, tbody td { padding-block: 1.05rem; border-top: 1px solid var(--filet); }
+  tbody th { font-weight: 600; }
+  th:first-child { color: var(--rouge); padding-right: clamp(1rem, 3vw, 3rem); }
+  thead th:last-child, td { padding-left: clamp(1rem, 3vw, 3rem); border-left: 1px solid var(--filet); }
+  tfoot th, tfoot td {
+    border-top: 2px solid var(--encre);
+    border-bottom: 6px double var(--encre);
+    padding-block: .9rem;
+    font-size: clamp(1.3rem, 2.6vw, 2rem);
+    font-weight: 800;
+  }
+  tfoot th:first-child { color: var(--encre); }
+
+  .parcours { padding-block: clamp(3.5rem, 8vw, 6.5rem); display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+  .lieux { list-style: none; padding: 0; font-size: clamp(2rem, 5.2vw, 4rem); font-weight: 800; line-height: 1.04; letter-spacing: -.025em; }
+  .parcours p + p { margin-top: 1rem; }
+
+  .pied { background: var(--encre); color: var(--papier); }
+  .pied > div { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+  .pied h2 { font-size: clamp(1.8rem, 4.4vw, 3.4rem); font-weight: 800; line-height: 1.05; letter-spacing: -.025em; max-width: 20ch; }
+  .joindre { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; margin-top: 1.8rem; font-size: clamp(1.1rem, 2vw, 1.45rem); font-weight: 600; }
+
+  .joindre { align-items: center; }
+  .joindre a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  .joindre a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+  @media (max-width: 700px) {
+    .tete { grid-template-columns: 1fr; }
+    .photo { width: 9rem; order: -1; }
+    .parcours { grid-template-columns: 1fr; }
+    table, thead, tbody, tfoot, tr, th, td { display: block; width: auto; }
+    thead th { padding-bottom: .1rem; }
+    thead tr { padding-bottom: 1rem; }
+    thead th:last-child, td { padding-left: 0; border-left: 0; }
+    tbody tr { border-top: 1px solid var(--filet); padding-block: 1rem; }
+    tbody th, tbody td { border: 0; padding-block: 0; }
+    tbody td { margin-top: .35rem; }
+    tfoot tr { display: flex; justify-content: space-between; border-top: 2px solid var(--encre); border-bottom: 6px double var(--encre); padding-block: .8rem; }
+    tfoot th, tfoot td { border: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="tete">
+    <div>
+      <h1>David Sid</h1>
+      <p class="metier">Administrateur de lieux culturels et d’associations</p>
+      <p class="intro">Le budget, les subventions, les contrats, l’équipe : je m’occupe de tout ce que le public ne voit pas. Je suis disponible pour un poste, un remplacement ou une mission courte.</p>
+    </div>
+    <img class="photo" src="david-sid.jpg" width="960" height="1200" alt="Portrait de David Sid">
+  </header>
+
+  <table role="table">
+    <thead role="rowgroup">
+      <tr role="row"><th role="columnheader" scope="col">Ce qui coince</th><th role="columnheader" scope="col">Ce que je fais</th></tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <th role="rowheader" scope="row">Le suivi du budget est mal tenu, ou il n’y en a pas du tout.</th>
+        <td role="cell">Je récupère le budget voté, la comptabilité, les engagements et les dépenses, et j’en fais un suivi simple. Vous savez enfin où vous en êtes.</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">L’administrateur est parti et personne n’a repris ses dossiers.</th>
+        <td role="cell">Je prends le relais, je trie les urgences et je tiens le poste jusqu’à l’arrivée du suivant.</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">Le bilan de la subvention est à rendre et il manque des pièces.</th>
+        <td role="cell">Je retrouve les pièces, je monte le bilan et j’appelle le financeur s’il faut un délai.</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">La subvention arrive en juin, les salaires tombent en mars.</th>
+        <td role="cell">Je fais le plan de trésorerie mois par mois, pour voir le trou avant d’y tomber.</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">Le cabinet comptable pose des questions et personne n’a la réponse.</th>
+        <td role="cell">Je ne suis pas expert-comptable, les comptes annuels restent donc chez lui. Je lui prépare tout ce qu’il attend.</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">Dans l’équipe, on ne sait plus qui valide quoi.</th>
+        <td role="cell">J’écris noir sur blanc qui décide, qui signe et qui paie.</td>
+      </tr>
+    </tbody>
+    <tfoot role="rowgroup">
+      <tr role="row"><th role="rowheader" scope="row">Total</th><td role="cell">À l’équilibre</td></tr>
+    </tfoot>
+  </table>
+
+  <section class="parcours" aria-label="Parcours">
+    <ul class="lieux">
+      <li>Le Vivat</li>
+      <li>Le Plan</li>
+      <li>Le Temps Machine</li>
+      <li>Théâtre d’Arras</li>
+    </ul>
+    <div>
+      <p>J’ai été administrateur dans ces quatre maisons, avec des budgets de 1,2 à 1,8 million d’euros par an, et au festival Terres du Son, avec 3 millions. En tout, plus de 15 ans de métier.</p>
+      <p>J’ai aussi enseigné l’administration culturelle et la gestion budgétaire à Sciences Po Lille, à l’Institut Catholique de Lille et à l’Université d’Évry.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div>
+    <h2>Dites-moi ce dont vous avez besoin.</h2>
+    <p class="joindre">
+      <a href="mailto:david.sid.conseil@gmail.com">david.sid.conseil@gmail.com</a>
+      <a href="tel:+33662708507">06 62 70 85 07</a>
+      <a href="CV-David-Sid.pdf">CV en PDF</a>
+      <span>Capinghem, près de Lille</span>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
